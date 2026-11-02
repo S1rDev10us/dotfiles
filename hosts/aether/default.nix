@@ -29,6 +29,7 @@
       };
       terminal.enable = true;
       unity.enable = true;
+      VR.enable = true;
       zsa.enable = true;
     };
     services = {
