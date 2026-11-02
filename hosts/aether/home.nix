@@ -41,40 +41,20 @@
       spawn-at-startup "obsidian"
     ''
 
-    # (let
-    #   workspaces = ["web" "comms" "notes"];
-    #   workspace = lib.listToAttrs (lib.map (ws: lib.nameValuePair ws ws) workspaces);
-    #   window-rule = rules: ''
-    #     window-rule {
-    #       ${lib.join "\n  " (lib.flatten rules)}
-    #     }
-    #   '';
-    #   onWorkspace = startupOnly: ws: apps: let
-    #     atStartup =
-    #       if startupOnly
-    #       then " at-startup=true"
-    #       else "";
-    #   in
-    #     window-rule [
-    #       (lib.map (app-id: "match app-id=\"${app-id}\"${atStartup}") apps)
-    #       ""
-    #       "open-on-workspace \"${ws}\""
-    #     ];
-    # in
-    #   lib.join "\n" (lib.flatten [
-    #     (lib.map (ws: "workspace \"${ws}\"") workspaces)
-    #     (onWorkspace true workspace.web config.workspaces.web)
-    #     (onWorkspace false workspace.comms config.workspaces.communications)
-    #     (onWorkspace false workspace.notes config.workspaces.notes)
-    #     # Obsidian started setting electron as it's id at some point
-    #     ''
-    #       window-rule {
-    #         match title="Obsidian"
-    #         match title="Super Productivity"
+    ''
+      workspace "obsidian"
+      window-rule {
+        match app-id="md.obsidian.Obsidian"
 
-    #         open-on-workspace "${workspace.notes}"
-    #       }
-    #     ''
-    #   ]))
+        open-on-workspace "obsidian"
+      }
+
+      workspace "web"
+      window-rule {
+        match app-id="firefox"
+
+        open-on-workspace "web"
+      }
+    ''
   ];
 }
