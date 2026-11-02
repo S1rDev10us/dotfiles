@@ -16,6 +16,7 @@
       fileNavigation.enable = true;
       firefox.enable = true;
       helix.enable = true;
+      miscDesktop.enable = true;
       office.enable = true;
       open-preset-apps = {
         enable = true;
@@ -32,7 +33,6 @@
       unity.enable = true;
       VR.enable = true;
       zsa.enable = true;
-      miscDesktop.enable = true;
     };
     services = {
       audio.enable = true;
