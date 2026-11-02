@@ -4,7 +4,7 @@
   ...
 }: {
   nixpkgs.overlays = [
-    (final: prev: builtins.removeAttrs (inputs.nixpkgs-xr.overlays.default final prev) ["wivrn"])
+    inputs.nixpkgs-xr.overlays.default
   ];
   programs.steam = {
     # https://wiki.vronlinux.org/docs/distros/nixos/#steam-games-and-openvr-apps
@@ -33,7 +33,7 @@
   services.wivrn = {
     enable = true;
     openFirewall = true;
-    package = pkgs.wivrn.override {cudaSupport = true;};
+    package = pkgs.callPackage pkgs.unstable.wivrn.override {cudaSupport = true;};
   };
   # services.wivern.openFirewall doesn't open 5353
   # https://discord.com/channels/1332686329800294462/1455795662108098631/1455821071671627827
