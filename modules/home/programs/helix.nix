@@ -13,12 +13,14 @@
       "node_modules"
     ];
     extraPackages = with pkgs; [
+      alejandra
+      csharpier
+      lldb
       nil
+      omnisharp-roslyn
       prettier
       ripgrep
-      lldb
       taplo
-      alejandra
     ];
   };
 }
