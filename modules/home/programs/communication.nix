@@ -14,5 +14,6 @@
   ]);
   unfreePackages = with pkgs; [
     discord
+    "discord-unwrapped"
   ];
 }

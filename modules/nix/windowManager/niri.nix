@@ -8,6 +8,8 @@
     useNautilus = false;
   };
 
+  services.displayManager.defaultSession = "niri";
+
   services.gnome.gnome-keyring.enable = false;
 
   xdg.portal = {
