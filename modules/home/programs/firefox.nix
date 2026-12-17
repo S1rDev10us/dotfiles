@@ -9,6 +9,7 @@
 }: {
   programs.firefox = {
     enable = true;
+    configPath = ".mozilla/firefox";
     profiles = let
       extensions = with inputs.firefox-extensions.packages.${pkgs.stdenv.hostPlatform.system}; [
         noscript
@@ -66,9 +67,9 @@
         name = user;
         isDefault = true;
       };
-      youtube = settingsFrom {
+      business = settingsFrom {
         id = 1;
-        name = "youtube";
+        name = "business";
       };
       comms = settingsFrom {
         id = 2;
