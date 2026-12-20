@@ -3,6 +3,7 @@
   inputs,
   ...
 }: {
+  programs.firefox.configPath = ".mozilla/firefox";
   programs.niri.extraRules = [
     ''
       input {

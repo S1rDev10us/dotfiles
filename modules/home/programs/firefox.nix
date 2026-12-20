@@ -9,7 +9,6 @@
 }: {
   programs.firefox = {
     enable = true;
-    configPath = ".mozilla/firefox";
     profiles = let
       extensions = with inputs.firefox-extensions.packages.${pkgs.stdenv.hostPlatform.system}; [
         noscript
