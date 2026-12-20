@@ -9,7 +9,7 @@
   ];
   boot.kernelModules = ["legion-laptop"];
   # Use latest kernel.
-  boot.kernelPackages = pkgs.linuxPackages_7_2;
+  boot.kernelPackages = pkgs.linuxPackages_7_3;
 
   nixpkgs.overlays = [
     # Need to use a version >= 0.0.27
