@@ -89,7 +89,7 @@ update: update-all && rebuild
 
 # Update only some specific flake inputs
 update-only:
-    @nix flake update nixpkgs home-manager nixpkgs-unstable firefox-extensions
+    @nix flake update nixpkgs home-manager nixpkgs-unstable firefox-extensions nixpkgs-xr
 
 # Update all flake inputs
 update-all: && update-templates
