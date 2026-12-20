@@ -16,6 +16,8 @@
     # ''
     ''
       output "DP-2" {
+        mode "5120x1440"
+        scale 1
         layout {
           default-column-width { proportion 0.33333; }
           preset-column-widths {
