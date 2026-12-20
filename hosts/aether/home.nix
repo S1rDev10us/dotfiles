@@ -1,10 +1,4 @@
-{
-  lib,
-  config,
-  pkgs,
-  outputs,
-  ...
-}: {
+{pkgs, ...}: {
   # nixpkgs.overlays = [
   #   (final: prev: {
   #     blender = prev.blender.override {
@@ -39,6 +33,7 @@
       }
 
       spawn-at-startup "obsidian"
+      spawn-at-startup "super-productivity"
     ''
 
     ''
