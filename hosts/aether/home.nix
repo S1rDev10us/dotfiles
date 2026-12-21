@@ -46,7 +46,7 @@
 
       workspace "web"
       window-rule {
-        match app-id="firefox"
+        match app-id="^firefox$"
 
         open-on-workspace "web"
       }
